@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ticket Counter - Answer to Sell</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <header>
+            <h1>🎟️ TICKET COUNTER</h1>
+            <p>Answer to Sell - DSA Challenge</p>
+        </header>
+
+        <section class="stats">
+            <div class="stat-box">
+                <h3>❤️ Lives</h3>
+                <p id="lives">❤️ ❤️ ❤️</p>
+            </div>
+
+            <div class="stat-box">
+                <h3>⭐ Score</h3>
+                <p id="score">0</p>
+            </div>
+
+            <div class="stat-box">
+                <h3>🎫 Tickets Sold</h3>
+                <p id="sold">0</p>
+            </div>
+
+            <div class="stat-box">
+                <h3>⏱️ Time</h3>
+                <p id="timer">00:00</p>
+            </div>
+        </section>
+
+        <main id="home-screen">
+            <h2>Welcome to Ticket Counter!</h2>
+            <p>Answer DSA questions and sell tickets to customers.</p>
+            <button onclick="startGame()">START GAME</button>
+        </main>
+
+        <main id="game-screen" class="hidden">
+
+            <section class="customers">
+                <h2>👥 Customer Queue</h2>
+                <div id="customer-list"></div>
+                <p id="queue-info">Waiting Customers: 5</p>
+            </section>
+
+            <section class="question-box">
+                <h2>🎤 Customer Question</h2>
+
+                <p id="customer-name">Customer 1</p>
+
+                <h3 id="question">Question will appear here</h3>
+
+                <div id="options"></div>
+
+                <div class="anger-box">
+                    <p>😡 Customer Anger</p>
+                    <div class="anger-background">
+                        <div id="anger-bar"></div>
+                    </div>
+                </div>
+
+                <p id="message"></p>
+            </section>
+
+        </main>
+
+        <main id="result-screen" class="hidden">
+            <h1 id="result-title">Game Over!</h1>
+            <h2 id="final-score">Score: 0</h2>
+            <h3 id="final-sold">Tickets Sold: 0</h3>
+            <button onclick="startGame()">PLAY AGAIN</button>
+        </main>
+
+        <footer>
+            <p>DSA Project | Queue (FIFO) + Array</p>
+            <p>Developed by Student</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
